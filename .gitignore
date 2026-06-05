@@ -1,0 +1,5 @@
+# Compiled objects
+*.o
+
+# Target binary
+fm10k-switch-demo
